@@ -1,6 +1,6 @@
-package CloudCom.Login;
+package Dispatcher.Login;
 
-//import PreferAirline.PreferAirLine;
+
 import com.shaft.driver.SHAFT;
 import org.openqa.selenium.By;
 import org.testng.asserts.SoftAssert;
@@ -17,7 +17,7 @@ public class LogIn_Page {
 
     final By TXT_UserName = By.xpath("//input[@id=\"email\"]");
     final By TXT_Password = By.xpath("//input[@id=\"password\"]");
-    final By CBOX_RememberMe = By.id("Input_RememberMe");
+    final By CBOX_RememberMe = By.xpath("//input[@type=\"checkbox\"]");
     final By BTN_Login = By.xpath("//button[@type=\"submit\"]");
     final By TXT_Warm = By.xpath("//span[@class=\"text-danger\"]");
 

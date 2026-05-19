@@ -1,4 +1,4 @@
-package CloudCom.Login;
+package Dispatcher.Login;
 import com.shaft.driver.DriverFactory;
 import com.shaft.driver.SHAFT;
 import org.testng.annotations.AfterTest;
@@ -12,7 +12,7 @@ public class TestBase_TC {
     public void setupBrowse() throws InterruptedException {
         driver = new SHAFT.GUI.WebDriver(DriverFactory.DriverType.CHROME);
         driver.browser().maximizeWindow();
-        driver.browser().navigateToURL("https://staging.cloudcom.me/Login");
+        driver.browser().navigateToURL("https://10.2.10.209:5050/Login");
         Thread.sleep(5000);
     }
 
